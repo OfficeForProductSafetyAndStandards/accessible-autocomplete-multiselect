@@ -33,10 +33,10 @@
     "wdio": "cross-env NODE_ENV=test wdio test/wdio.config.js"
   },
   "dependencies": {
-    "qs": ">=6.17.1"
+    "qs": ">=6.17.1",
+    "rimraf": "^6.1.4"
   },
   "devDependencies": {
-    "glob": "^15.0.0",
     "@babel/core": "^8.1.4",
     "@babel/eslint-parser": "^8.1.2",
     "@babel/plugin-transform-react-jsx": "^8.0.1",
@@ -61,9 +61,9 @@
     "css-loader": "^7.1.5",
     "cssnano": "^9.9.0",
     "cssnano-preset-default": "^9.8.0",
-    "devtools": "^8.42.0",
     "dotenv": "^18.0.10",
     "fast-xml-parser": "^5.12.0",
+    "glob": "^15.0.0",
     "husky": "^9.1.7",
     "js-yaml": "^5.5.0",
     "karma": "^6.4.4",
@@ -71,6 +71,7 @@
     "karma-mocha": "^2.0.1",
     "karma-mocha-reporter": "^2.2.5",
     "karma-sourcemap-loader": "^0.4.0",
+    "karma-spec-reporter": "^0.0.37",
     "karma-webpack": "^5.0.1",
     "mini-css-extract-plugin": "^2.10.2",
     "mocha": "^12.0.3",

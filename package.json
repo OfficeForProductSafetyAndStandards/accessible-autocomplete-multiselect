@@ -36,6 +36,7 @@
     "qs": ">=6.17.1"
   },
   "devDependencies": {
+    "glob": "^15.0.0",
     "@babel/core": "^8.1.4",
     "@babel/eslint-parser": "^8.1.2",
     "@babel/plugin-transform-react-jsx": "^8.0.1",
